@@ -32,11 +32,3 @@ python main.py -t pull-up
 # or python main.py -t squat
 
 ```
-
-## Contributors
-
-👤 **Raiyan Bashir Mahin**
-
-* LinkedIn: [@raiyanmahin](https://www.linkedin.com/in/raiyanmahin/)
-* GitHub: [@RaiyanMahin](https://github.com/RaiyanMahin)
-
